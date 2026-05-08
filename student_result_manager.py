@@ -17,9 +17,9 @@ while True:
         print(f"{name} Successfully Added!")
     elif choice == "2":
         if not student:
-            print("No stdent found!")
+            print("No student found!")
         else:
-            for name, maqrks in student.items():
+            for name, marks in student.items():
                 print(name, ":", marks)
 
     elif choice == "3":
@@ -27,6 +27,7 @@ while True:
 
         if name in student:
             marks = student[name]
+            
 
             if marks>=40:
                 print("PASS")
@@ -39,4 +40,4 @@ while True:
         break
 
     else:
-        print("In-valid")
+        print("In-valid choice! Please try again.")
