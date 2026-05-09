@@ -37,7 +37,10 @@ while True:
                     print("Grade: B")
                 elif marks>=70:
                     print("Grade: C")
+                elif marks>=60:
+                    print("Grade: D")
                     
+
 
 
             else:
