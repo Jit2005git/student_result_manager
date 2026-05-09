@@ -31,6 +31,11 @@ while True:
 
             if marks>=40:
                 print("PASS")
+                if marks>=90:
+                    print("Grade: A")
+                elif marks>=80:
+                    print("Grade: B")
+                    
 
             else:
                 print("FAIL")
